@@ -152,8 +152,8 @@ CodeMix-Inject/
 Dataset
 
 The complete CodeMix-Inject dataset is publicly available on Kaggle.
-
-👉 View the CodeMix-Inject Dataset on Kaggle
+[
+👉 View the CodeMix-Inject Dataset on Kaggle]([url](https://www.kaggle.com/datasets/supriyakumarv/codemix-injectcode-mixed-prompt-injection-dataset))
 
 The repository also contains the dataset files used for the experiments in the dataset/ directory.
 
